@@ -1,2 +1,2 @@
 Here is a screenshot of the the webpage.
-![](https://imgur.com/LCfAQYB)
+![](https://i.imgur.com/LCfAQYB.png)
